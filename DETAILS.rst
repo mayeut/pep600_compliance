@@ -13,7 +13,7 @@
 .. |anolisos-8| image:: https://img.shields.io/static/v1?label=anolisos&message=8%20(EOL%3A2031-03-31)&color=green
 .. |archlinux-latest| image:: https://img.shields.io/static/v1?label=archlinux&message=latest%20(rolling)&color=purple&logo=arch-linux&logoColor=white
 .. |centos-stream10| image:: https://img.shields.io/static/v1?label=centos&message=stream10%20(EOL%3A2030-01-01)&color=green&logo=centos&logoColor=white
-.. |centos-stream9| image:: https://img.shields.io/static/v1?label=centos&message=stream9%20(EOL%3A2027-05-31)&color=green&logo=centos&logoColor=white
+.. |centos-stream9| image:: https://img.shields.io/static/v1?label=centos&message=stream9%20(EOL%3A2027-05-31)&color=yellow&logo=centos&logoColor=white
 .. |debian-experimental| image:: https://img.shields.io/static/v1?label=debian&message=experimental%20(rolling)&color=purple&logo=debian&logoColor=white
 .. |debian-unstable| image:: https://img.shields.io/static/v1?label=debian&message=unstable%20(rolling)&color=purple&logo=debian&logoColor=white
 .. |debian-testing| image:: https://img.shields.io/static/v1?label=debian&message=testing%20(rolling)&color=purple&logo=debian&logoColor=white
@@ -25,7 +25,7 @@
 .. |debian-8| image:: https://img.shields.io/static/v1?label=debian&message=8%20(EOL%3A2018-06-06%20/%20LTS%3A2020-06-30%20/%20ELTS%3A2025-06-30)&color=black&logo=debian&logoColor=white
 .. |fedora-rawhide| image:: https://img.shields.io/static/v1?label=fedora&message=rawhide%20(rolling)&color=purple&logo=fedora&logoColor=white
 .. |fedora-45| image:: https://img.shields.io/static/v1?label=fedora&message=45%20(EOL%3A2027-11-24)&color=green&logo=fedora&logoColor=white
-.. |fedora-44| image:: https://img.shields.io/static/v1?label=fedora&message=44%20(EOL%3A2027-06-02)&color=green&logo=fedora&logoColor=white
+.. |fedora-44| image:: https://img.shields.io/static/v1?label=fedora&message=44%20(EOL%3A2027-06-02)&color=yellow&logo=fedora&logoColor=white
 .. |fedora-43| image:: https://img.shields.io/static/v1?label=fedora&message=43%20(EOL%3A2026-12-09)&color=yellow&logo=fedora&logoColor=white
 .. |fedora-42| image:: https://img.shields.io/static/v1?label=fedora&message=42%20(EOL%3A2026-05-27)&color=black&logo=fedora&logoColor=white
 .. |fedora-41| image:: https://img.shields.io/static/v1?label=fedora&message=41%20(EOL%3A2025-12-15)&color=black&logo=fedora&logoColor=white
@@ -334,8 +334,8 @@ If your favorite distro does not appear here:
    "manylinux_2_40", "|ubuntu-24.10|"
    "manylinux_2_41", "|debian-13| |ubuntu-25.04|"
    "manylinux_2_42", "|ubuntu-25.10|"
-   "manylinux_2_43", "|debian-testing| |debian-unstable| |ubuntu-26.04| |ubuntu-devel|"
-   "manylinux_2_44", "|debian-experimental| |opensuse-tumbleweed| |ubuntu-rolling|"
+   "manylinux_2_43", "|debian-testing| |debian-unstable| |ubuntu-26.04|"
+   "manylinux_2_44", "|debian-experimental| |opensuse-tumbleweed| |ubuntu-devel| |ubuntu-rolling|"
 .. end compatibility_armv7l
 
 .. begin compatibility_riscv64
