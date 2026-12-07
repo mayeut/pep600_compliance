@@ -23,7 +23,7 @@ repos:
   - id: trailing-whitespace
 
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: 25bcf95026b96e2dd3c0aec3090c3d6ef6ca2e6c  # frozen: v0.17.3
+  rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
   hooks:
   - id: ruff-check
     args: ["--fix", "--show-fixes"]
@@ -38,7 +38,7 @@ repos:
       - types-requests
 
 - repo: https://github.com/henryiii/flake8-lazy
-  rev: 2db69f40494cc912ede966160695ede82eb6ebac  # frozen: v0.10.1
+  rev: 902f401b8bf051ff7e0acb03c4bee38005204859  # frozen: v1.0.0
   hooks:
   - id: flake8-lazy
     args: ["--apply=native"]
