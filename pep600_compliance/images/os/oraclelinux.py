@@ -122,30 +122,4 @@ ORACLELINUX_LIST: list[base.Base] = [
             ],
         ],
     ),
-    # Extended support
-    OracleLinux(
-        "oraclelinux:6-slim",
-        ("EOL:2021-03-31", "ELTS:2024-12-31"),
-        machines=("x86_64",),
-        pkg_manager=package_manager.YUM(
-            run_once=[["yum-config-manager", "--enable", "ol6_software_collections"]],
-        ),
-        packages=[
-            [
-                "which",
-                "python",
-                "rh-python36-python-pip",
-                "libstdc++",
-                "glib2",
-                "libX11",
-                "libXext",
-                "libXrender",
-                "mesa-libGL",
-                "libICE",
-                "libSM",
-                "libatomic",
-            ],
-        ],
-        python="/opt/rh/rh-python36/root/usr/bin/python3",
-    ),
 ]

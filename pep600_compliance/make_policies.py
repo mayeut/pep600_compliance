@@ -45,8 +45,13 @@ class Incompatibility:
 
 
 def load_distros(path: Path) -> list[Distribution]:
+    machine = path.name
     result: list[Distribution] = []
-    for cache_file_path in path.glob("*.json"):
+    paths = list(path.glob("*.json"))
+    # load EOL manylinux2010 to keep blacklisted symbols
+    if machine == "x86_64":
+        paths.append(path.parent / "manylinux-2010-x86_64.json")
+    for cache_file_path in paths:
         distro_parts = cache_file_path.stem.split("-", 1)
         distro_dict = json.loads(cache_file_path.read_text())
         if "LIBATOMIC" not in distro_dict["symbols"]:
@@ -55,7 +60,7 @@ def load_distros(path: Path) -> list[Distribution]:
             name=distro_parts[0],
             version=distro_parts[1].replace("-slim", ""),
             glibc_version=distro_dict["glibc_version"],
-            machine=cache_file_path.parent.name,
+            machine=machine,
             symbols={k: set(v) for k, v in distro_dict["symbols"].items()},
             extra=distro_dict["extra"],
             libz_so_1=distro_dict["libz.so.1"],
@@ -193,6 +198,8 @@ def make_distros(
     result: dict[str, list[str]] = defaultdict(list)
     incompatibilities: dict[str, Incompatibility] = defaultdict(Incompatibility)
     for distro in distros:
+        if (distro.name, distro.version) == ("manylinux", "2010-x86_64"):
+            continue
         distro_glibc_version = distro.glibc_version_tuple
         distro_description = f"{distro.name} {distro.version}"
         if len(distro_glibc_version) == 3:

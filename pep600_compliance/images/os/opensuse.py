@@ -70,10 +70,4 @@ OPENSUSE_LIST: list[base.Base] = [
         machines=("x86_64", "aarch64"),
         packages=[OPENSUSE_PACKAGES, ["libnsl1"]],
     ),
-    OpenSUSE(
-        "opensuse/leap:15.5",
-        ("EOL:2024-12-31",),
-        machines=("x86_64", "aarch64", "ppc64le", "s390x", "armv7l"),
-        packages=[OPENSUSE_PACKAGES],
-    ),
 ]

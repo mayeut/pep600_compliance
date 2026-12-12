@@ -93,12 +93,4 @@ FEDORA_LIST: list[base.Base] = [
         pkg_manager=DNF(),
         packages=[["libnsl", *FEDORA_PACKAGES]],
     ),
-    Fedora(
-        "fedora:39",
-        # https://fedorapeople.org/groups/schedule/f-41/f-41-key-tasks.html
-        ("EOL:2024-11-19",),
-        machines=("x86_64", "aarch64", "ppc64le", "s390x"),
-        pkg_manager=DNF(),
-        packages=[["libnsl", *FEDORA_PACKAGES]],
-    ),
 ]

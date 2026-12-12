@@ -66,7 +66,6 @@ This mostly mimics Debian lifecycle.
    "fedora 42", "2026-05-27", "", ""
    "fedora 41", "2025-12-15", "", ""
    "fedora 40", "2025-05-13", "", ""
-   "fedora 39", "2024-11-19", "", ""
 .. csv-table:: mageia
    :header: "distro", "EOL", "LTS", "ELTS"
 
@@ -80,9 +79,7 @@ This mostly mimics Debian lifecycle.
    "manylinux 2_34", "2032-05-31", "", ""
    "manylinux 2_31", "2030-04-02", "", ""
    "manylinux 2_28", "2029-05-31", "", ""
-   "manylinux 2_24", "2020-07-05", "2022-06-30", ""
    "manylinux 2014", "2024-06-30", "", ""
-   "manylinux 2010", "2020-11-30", "", ""
 .. csv-table:: opencloudos
    :header: "distro", "EOL", "LTS", "ELTS"
 
@@ -98,7 +95,6 @@ This mostly mimics Debian lifecycle.
    "opensuse tumbleweed", "rolling", "", ""
    "opensuse 16.0", "2027-10-31", "", ""
    "opensuse 15.6", "2026-04-30", "", ""
-   "opensuse 15.5", "2024-12-31", "", ""
 .. csv-table:: oraclelinux
    :header: "distro", "EOL", "LTS", "ELTS"
 
@@ -106,7 +102,6 @@ This mostly mimics Debian lifecycle.
    "oraclelinux 9", "2032-06-30", "", "2035-06-30"
    "oraclelinux 8", "2029-07-31", "", "2032-07-31"
    "oraclelinux 7", "2024-12-31", "", "2028-06-30"
-   "oraclelinux 6", "2021-03-31", "", "2024-12-31"
 .. csv-table:: photon
    :header: "distro", "EOL", "LTS", "ELTS"
 
@@ -140,7 +135,6 @@ This mostly mimics Debian lifecycle.
    "ubuntu 25.04", "2026-01-31", "", ""
    "ubuntu 24.10", "2025-07-11", "", ""
    "ubuntu 24.04", "2029-04-30", "", "2034-04-30"
-   "ubuntu 23.10", "2024-07-14", "", ""
    "ubuntu 22.04", "2027-04-30", "", "2032-04-09"
    "ubuntu 20.04", "2025-04-02", "", "2030-04-02"
    "ubuntu 18.04", "2023-05-31", "", "2028-04-01"

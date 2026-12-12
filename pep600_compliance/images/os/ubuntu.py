@@ -121,13 +121,6 @@ UBUNTU_LIST: list[base.Base] = [
         packages=[["python3-pip", *UBUNTU_PACKAGES]],
     ),
     Ubuntu(
-        "ubuntu:23.10",
-        ("EOL:2024-07-14",),
-        machines=("x86_64", "aarch64", "ppc64le", "s390x", "armv7l"),
-        packages=[["python3-pip", *UBUNTU_PACKAGES_OLD]],
-        apt_sources_update=UBUNTU_APT_OLD,
-    ),
-    Ubuntu(
         "ubuntu:22.04",
         ("EOL:2027-04-30", "ELTS:2032-04-09"),
         machines=("x86_64", "aarch64", "ppc64le", "s390x", "armv7l", "riscv64"),

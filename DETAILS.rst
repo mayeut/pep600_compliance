@@ -30,7 +30,6 @@
 .. |fedora-42| image:: https://img.shields.io/static/v1?label=fedora&message=42%20(EOL%3A2026-05-27)&color=black&logo=fedora&logoColor=white
 .. |fedora-41| image:: https://img.shields.io/static/v1?label=fedora&message=41%20(EOL%3A2025-12-15)&color=black&logo=fedora&logoColor=white
 .. |fedora-40| image:: https://img.shields.io/static/v1?label=fedora&message=40%20(EOL%3A2025-05-13)&color=black&logo=fedora&logoColor=white
-.. |fedora-39| image:: https://img.shields.io/static/v1?label=fedora&message=39%20(EOL%3A2024-11-19)&color=black&logo=fedora&logoColor=white
 .. |mageia-cauldron| image:: https://img.shields.io/static/v1?label=mageia&message=cauldron%20(rolling)&color=purple
 .. |mageia-10| image:: https://img.shields.io/static/v1?label=mageia&message=10%20(EOL%3A2028-03-31)&color=green
 .. |mageia-9| image:: https://img.shields.io/static/v1?label=mageia&message=9%20(EOL%3A2026-09-29)&color=black
@@ -38,21 +37,17 @@
 .. |manylinux-2_34| image:: https://img.shields.io/static/v1?label=manylinux&message=2_34%20(EOL%3A2032-05-31)&color=green&logo=python&logoColor=white
 .. |manylinux-2_31| image:: https://img.shields.io/static/v1?label=manylinux&message=2_31%20(EOL%3A2030-04-02)&color=green&logo=python&logoColor=white
 .. |manylinux-2_28| image:: https://img.shields.io/static/v1?label=manylinux&message=2_28%20(EOL%3A2029-05-31)&color=green&logo=python&logoColor=white
-.. |manylinux-2_24| image:: https://img.shields.io/static/v1?label=manylinux&message=2_24%20(EOL%3A2020-07-05%20/%20LTS%3A2022-06-30)&color=black&logo=python&logoColor=white
 .. |manylinux-2014| image:: https://img.shields.io/static/v1?label=manylinux&message=2014%20(EOL%3A2024-06-30)&color=black&logo=python&logoColor=white
-.. |manylinux-2010| image:: https://img.shields.io/static/v1?label=manylinux&message=2010%20(EOL%3A2020-11-30)&color=black&logo=python&logoColor=white
 .. |opencloudos-9| image:: https://img.shields.io/static/v1?label=opencloudos&message=9%20(EOL%3A2033-04-30)&color=green
 .. |opencloudos-8| image:: https://img.shields.io/static/v1?label=opencloudos&message=8%20(EOL%3A2029-05-31)&color=green
 .. |openeuler-24.03| image:: https://img.shields.io/static/v1?label=openeuler&message=24.03%20(EOL%3A2028-03-31)&color=green
 .. |opensuse-tumbleweed| image:: https://img.shields.io/static/v1?label=opensuse&message=tumbleweed%20(rolling)&color=purple&logo=opensuse&logoColor=white
 .. |opensuse-16.0| image:: https://img.shields.io/static/v1?label=opensuse&message=16.0%20(EOL%3A2027-10-31)&color=green&logo=opensuse&logoColor=white
 .. |opensuse-15.6| image:: https://img.shields.io/static/v1?label=opensuse&message=15.6%20(EOL%3A2026-04-30)&color=black&logo=opensuse&logoColor=white
-.. |opensuse-15.5| image:: https://img.shields.io/static/v1?label=opensuse&message=15.5%20(EOL%3A2024-12-31)&color=black&logo=opensuse&logoColor=white
 .. |oraclelinux-10| image:: https://img.shields.io/static/v1?label=oraclelinux&message=10%20(EOL%3A2035-06-30%20/%20ELTS%3A2038-06-30)&color=green&logo=oracle&logoColor=white
 .. |oraclelinux-9| image:: https://img.shields.io/static/v1?label=oraclelinux&message=9%20(EOL%3A2032-06-30%20/%20ELTS%3A2035-06-30)&color=green&logo=oracle&logoColor=white
 .. |oraclelinux-8| image:: https://img.shields.io/static/v1?label=oraclelinux&message=8%20(EOL%3A2029-07-31%20/%20ELTS%3A2032-07-31)&color=green&logo=oracle&logoColor=white
 .. |oraclelinux-7| image:: https://img.shields.io/static/v1?label=oraclelinux&message=7%20(EOL%3A2024-12-31%20/%20ELTS%3A2028-06-30)&color=red&logo=oracle&logoColor=white
-.. |oraclelinux-6| image:: https://img.shields.io/static/v1?label=oraclelinux&message=6%20(EOL%3A2021-03-31%20/%20ELTS%3A2024-12-31)&color=black&logo=oracle&logoColor=white
 .. |photon-5.0| image:: https://img.shields.io/static/v1?label=photon&message=5.0%20(unknown)&color=lightgray&logo=vmware&logoColor=white
 .. |photon-4.0| image:: https://img.shields.io/static/v1?label=photon&message=4.0%20(EOL%3A2026-03-01)&color=black&logo=vmware&logoColor=white
 .. |rhubi-10| image:: https://img.shields.io/static/v1?label=rhubi&message=10%20(EOL%3A2035-05-31%20/%20ELTS%3A2038-05-31)&color=green&logo=red-hat&logoColor=white
@@ -71,7 +66,6 @@
 .. |ubuntu-25.04| image:: https://img.shields.io/static/v1?label=ubuntu&message=25.04%20(EOL%3A2026-01-31)&color=black&logo=ubuntu&logoColor=white
 .. |ubuntu-24.10| image:: https://img.shields.io/static/v1?label=ubuntu&message=24.10%20(EOL%3A2025-07-11)&color=black&logo=ubuntu&logoColor=white
 .. |ubuntu-24.04| image:: https://img.shields.io/static/v1?label=ubuntu&message=24.04%20(EOL%3A2029-04-30%20/%20ELTS%3A2034-04-30)&color=green&logo=ubuntu&logoColor=white
-.. |ubuntu-23.10| image:: https://img.shields.io/static/v1?label=ubuntu&message=23.10%20(EOL%3A2024-07-14)&color=black&logo=ubuntu&logoColor=white
 .. |ubuntu-22.04| image:: https://img.shields.io/static/v1?label=ubuntu&message=22.04%20(EOL%3A2027-04-30%20/%20ELTS%3A2032-04-09)&color=yellow&logo=ubuntu&logoColor=white
 .. |ubuntu-20.04| image:: https://img.shields.io/static/v1?label=ubuntu&message=20.04%20(EOL%3A2025-04-02%20/%20ELTS%3A2030-04-02)&color=red&logo=ubuntu&logoColor=white
 .. |ubuntu-18.04| image:: https://img.shields.io/static/v1?label=ubuntu&message=18.04%20(EOL%3A2023-05-31%20/%20ELTS%3A2028-04-01)&color=red&logo=ubuntu&logoColor=white
@@ -93,9 +87,7 @@ distros to build manylinux wheels given different manylinux policies.
 .. csv-table:: x86_64
    :header: "policy", "distros"
 
-   "manylinux_2_12", "|manylinux-2010|"
    "manylinux_2_17", "|manylinux-2014|"
-   "manylinux_2_24", "|manylinux-2_24|"
    "manylinux_2_28", "|manylinux-2_28|"
    "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_34", "|almalinux-9| |centos-stream9| |manylinux-2_34| |rockylinux-9|"
@@ -109,9 +101,7 @@ distros to build manylinux wheels given different manylinux policies.
 .. csv-table:: i686
    :header: "policy", "distros"
 
-   "manylinux_2_12", "|manylinux-2010|"
    "manylinux_2_17", "|manylinux-2014|"
-   "manylinux_2_24", "|manylinux-2_24|"
    "manylinux_2_28", "|manylinux-2_28|"
    "manylinux_2_31", "|debian-11|"
    "manylinux_2_34", "|manylinux-2_34|"
@@ -124,7 +114,6 @@ distros to build manylinux wheels given different manylinux policies.
    :header: "policy", "distros"
 
    "manylinux_2_17", "|manylinux-2014|"
-   "manylinux_2_24", "|manylinux-2_24|"
    "manylinux_2_28", "|manylinux-2_28|"
    "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_34", "|almalinux-9| |centos-stream9| |manylinux-2_34| |rockylinux-9|"
@@ -139,7 +128,6 @@ distros to build manylinux wheels given different manylinux policies.
    :header: "policy", "distros"
 
    "manylinux_2_17", "|manylinux-2014|"
-   "manylinux_2_24", "|manylinux-2_24|"
    "manylinux_2_28", "|manylinux-2_28|"
    "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_34", "|almalinux-9| |centos-stream9| |manylinux-2_34| |rockylinux-9|"
@@ -154,7 +142,6 @@ distros to build manylinux wheels given different manylinux policies.
    :header: "policy", "distros"
 
    "manylinux_2_17", "|manylinux-2014|"
-   "manylinux_2_24", "|manylinux-2_24|"
    "manylinux_2_28", "|manylinux-2_28|"
    "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_34", "|almalinux-9| |centos-stream9| |manylinux-2_34| |rockylinux-9|"
@@ -205,21 +192,20 @@ If your favorite distro does not appear here:
 .. csv-table:: x86_64
    :header: "policy", "distros"
 
-   "manylinux_2_12", "|manylinux-2010| |oraclelinux-6|"
    "manylinux_2_17", "|manylinux-2014| |oraclelinux-7| |rhubi-7|"
    "manylinux_2_19", "|debian-8|"
    "manylinux_2_23", "|alt-p8|"
-   "manylinux_2_24", "|debian-9| |manylinux-2_24|"
+   "manylinux_2_24", "|debian-9|"
    "manylinux_2_26", "|amazonlinux-2|"
    "manylinux_2_27", "|alt-p9| |ubuntu-18.04|"
    "manylinux_2_28", "|almalinux-8| |anolisos-8| |debian-10| |manylinux-2_28| |opencloudos-8| |oraclelinux-8| |rhubi-8| |rockylinux-8|"
-   "manylinux_2_31", "|debian-11| |opensuse-15.5| |ubuntu-20.04|"
+   "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_32", "|alt-p10| |photon-4.0|"
    "manylinux_2_33", "|slackware-15.0|"
    "manylinux_2_34", "|almalinux-9| |amazonlinux-2023| |centos-stream9| |manylinux-2_34| |oraclelinux-9| |rhubi-9| |rockylinux-9|"
    "manylinux_2_35", "|ubuntu-22.04|"
    "manylinux_2_36", "|debian-12| |mageia-9| |photon-5.0|"
-   "manylinux_2_38", "|alt-p11| |anolisos-23| |fedora-39| |opencloudos-9| |openeuler-24.03| |opensuse-15.6| |ubuntu-23.10|"
+   "manylinux_2_38", "|alt-p11| |anolisos-23| |opencloudos-9| |openeuler-24.03| |opensuse-15.6|"
    "manylinux_2_39", "|almalinux-10| |centos-stream10| |fedora-40| |oraclelinux-10| |rhubi-10| |rockylinux-10| |ubuntu-24.04|"
    "manylinux_2_40", "|fedora-41| |opensuse-16.0| |ubuntu-24.10|"
    "manylinux_2_41", "|debian-13| |fedora-42| |ubuntu-25.04|"
@@ -233,11 +219,10 @@ If your favorite distro does not appear here:
 .. csv-table:: i686
    :header: "policy", "distros"
 
-   "manylinux_2_12", "|manylinux-2010|"
    "manylinux_2_17", "|manylinux-2014|"
    "manylinux_2_19", "|debian-8|"
    "manylinux_2_23", "|alt-p8|"
-   "manylinux_2_24", "|debian-9| |manylinux-2_24|"
+   "manylinux_2_24", "|debian-9|"
    "manylinux_2_27", "|alt-p9| |ubuntu-18.04|"
    "manylinux_2_28", "|debian-10| |manylinux-2_28|"
    "manylinux_2_31", "|debian-11|"
@@ -255,16 +240,16 @@ If your favorite distro does not appear here:
    :header: "policy", "distros"
 
    "manylinux_2_17", "|manylinux-2014| |oraclelinux-7|"
-   "manylinux_2_24", "|debian-9| |manylinux-2_24|"
+   "manylinux_2_24", "|debian-9|"
    "manylinux_2_26", "|amazonlinux-2|"
    "manylinux_2_27", "|alt-p9| |ubuntu-18.04|"
    "manylinux_2_28", "|almalinux-8| |anolisos-8| |debian-10| |manylinux-2_28| |opencloudos-8| |oraclelinux-8| |rhubi-8| |rockylinux-8|"
-   "manylinux_2_31", "|debian-11| |opensuse-15.5| |ubuntu-20.04|"
+   "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_32", "|alt-p10| |photon-4.0|"
    "manylinux_2_34", "|almalinux-9| |amazonlinux-2023| |centos-stream9| |manylinux-2_34| |oraclelinux-9| |rhubi-9| |rockylinux-9|"
    "manylinux_2_35", "|ubuntu-22.04|"
    "manylinux_2_36", "|debian-12| |mageia-9| |photon-5.0|"
-   "manylinux_2_38", "|alt-p11| |anolisos-23| |fedora-39| |opencloudos-9| |openeuler-24.03| |opensuse-15.6| |ubuntu-23.10|"
+   "manylinux_2_38", "|alt-p11| |anolisos-23| |opencloudos-9| |openeuler-24.03| |opensuse-15.6|"
    "manylinux_2_39", "|almalinux-10| |centos-stream10| |fedora-40| |manylinux-2_39| |oraclelinux-10| |rhubi-10| |rockylinux-10| |ubuntu-24.04|"
    "manylinux_2_40", "|fedora-41| |opensuse-16.0| |ubuntu-24.10|"
    "manylinux_2_41", "|debian-13| |fedora-42| |ubuntu-25.04|"
@@ -279,14 +264,13 @@ If your favorite distro does not appear here:
    :header: "policy", "distros"
 
    "manylinux_2_17", "|manylinux-2014| |rhubi-7|"
-   "manylinux_2_24", "|debian-9| |manylinux-2_24|"
+   "manylinux_2_24", "|debian-9|"
    "manylinux_2_27", "|alt-p9| |ubuntu-18.04|"
    "manylinux_2_28", "|almalinux-8| |debian-10| |manylinux-2_28| |rhubi-8|"
-   "manylinux_2_31", "|debian-11| |opensuse-15.5| |ubuntu-20.04|"
+   "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_34", "|almalinux-9| |centos-stream9| |manylinux-2_34| |rhubi-9| |rockylinux-9|"
    "manylinux_2_35", "|ubuntu-22.04|"
    "manylinux_2_36", "|debian-12|"
-   "manylinux_2_38", "|fedora-39| |ubuntu-23.10|"
    "manylinux_2_39", "|almalinux-10| |centos-stream10| |fedora-40| |rhubi-10| |rockylinux-10| |ubuntu-24.04|"
    "manylinux_2_40", "|fedora-41| |opensuse-16.0| |ubuntu-24.10|"
    "manylinux_2_41", "|debian-13| |fedora-42| |ubuntu-25.04|"
@@ -301,14 +285,13 @@ If your favorite distro does not appear here:
    :header: "policy", "distros"
 
    "manylinux_2_17", "|manylinux-2014| |rhubi-7|"
-   "manylinux_2_24", "|debian-9| |manylinux-2_24|"
+   "manylinux_2_24", "|debian-9|"
    "manylinux_2_27", "|ubuntu-18.04|"
    "manylinux_2_28", "|almalinux-8| |debian-10| |manylinux-2_28| |rhubi-8|"
-   "manylinux_2_31", "|debian-11| |opensuse-15.5| |ubuntu-20.04|"
+   "manylinux_2_31", "|debian-11| |ubuntu-20.04|"
    "manylinux_2_34", "|almalinux-9| |centos-stream9| |manylinux-2_34| |rhubi-9| |rockylinux-9|"
    "manylinux_2_35", "|ubuntu-22.04|"
    "manylinux_2_36", "|debian-12|"
-   "manylinux_2_38", "|fedora-39| |ubuntu-23.10|"
    "manylinux_2_39", "|almalinux-10| |centos-stream10| |fedora-40| |rhubi-10| |rockylinux-10| |ubuntu-24.04|"
    "manylinux_2_40", "|fedora-41| |ubuntu-24.10|"
    "manylinux_2_41", "|debian-13| |fedora-42| |ubuntu-25.04|"
@@ -326,10 +309,9 @@ If your favorite distro does not appear here:
    "manylinux_2_24", "|debian-9|"
    "manylinux_2_27", "|ubuntu-18.04|"
    "manylinux_2_28", "|debian-10|"
-   "manylinux_2_31", "|debian-11| |manylinux-2_31| |opensuse-15.5| |ubuntu-20.04|"
+   "manylinux_2_31", "|debian-11| |manylinux-2_31| |ubuntu-20.04|"
    "manylinux_2_35", "|ubuntu-22.04|"
    "manylinux_2_36", "|debian-12|"
-   "manylinux_2_38", "|ubuntu-23.10|"
    "manylinux_2_39", "|ubuntu-24.04|"
    "manylinux_2_40", "|ubuntu-24.10|"
    "manylinux_2_41", "|debian-13| |ubuntu-25.04|"
